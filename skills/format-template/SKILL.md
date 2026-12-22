@@ -1,11 +1,11 @@
 ---
-name: <format>-edit            # kebab-case, e.g. kotc-longform, latte-ads, hpod-clips
-description: Edit <what this format is> in Premiere: <frame size>, <the two or three things that make it different>. Loads video-editor-hivemind first.
+name: <format>-edit            # kebab-case, e.g. podcast-longform, product-ads, interview-clips
+description: "Edit <what this format is> in Premiere: <frame size>, <the two or three things that make it different>. Loads hydra-video-editor first."
 ---
 
 # <Format name> (<aspect ratio>, <frame size>)
 
-**Load `video-editor-hivemind` first** and read the edit log it points to; this file adds only what is specific to <format>. <One line on what the creator wants from this format and who finishes it.>
+**Load `hydra-video-editor` first** and read the edit log it points to; this file adds only what is specific to <format>. <One line on what the creator wants from this format and who finishes it.>
 
 ## 1. Where things live
 
@@ -41,18 +41,22 @@ description: Edit <what this format is> in Premiere: <frame size>, <the two or t
 
 **Markers**: colours and names.
 
-**Audio pass**: what differs from the Hivemind audio pass, if anything.
+**Audio pass**: what differs from the core audio pass, if anything. The limiter rule (core section 9) is never overridden here.
 
 **Verify before reporting**: re-transcribe, contact sheet, `check_offline_media`, save.
 
-## 4. <Format> preferences (on top of the Hivemind list)
+## 4. <Format> preferences (on top of the core list)
 
 - One line per preference, with the date and the creator's words when they gave them.
 
 ## 5. Finish-quality checklist
 
-Numbered list of what a human editor had to fix on this format's first jobs. Empty until the first finished job is studied (Hivemind section 4, "Learning from a finished timeline").
+Numbered list of what a human editor had to fix on this format's first jobs. Empty until the first finished job is studied (core section 4, "Learning from a finished timeline").
 
-## 6. Delivery
+## 6. First-cut gate (optional)
 
-- Frame.io preset for this frame shape; where exports go; anything the Hivemind delivery section doesn't cover.
+Once a format has been through a round or two of review notes, turn the notes into checks that run before the first upload, grouped by kind (words, frames, clips, graphics, audio). See `example-lsn-longform` section 6.
+
+## 7. Delivery
+
+- Frame.io preset for this frame shape; where exports go; anything the core delivery section doesn't cover.
